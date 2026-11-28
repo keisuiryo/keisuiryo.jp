@@ -55,12 +55,27 @@ export default function Home() {
                         <li className="apply-step">
                             <span className="apply-step-number" aria-hidden="true">04</span>
                             <div className="apply-step-content">
-                                <h3>入寮</h3>
-                                <p>大学在籍が確定した後、新入寮確認書を提出してください。確認書の提出をもって、入寮意思の確認とします。</p>
+                                <h3>入寮意思の確認</h3>
+                                <p>大学への入学・在籍が確定し、入寮を希望する場合は、新入寮確認書を提出してください。確認書の提出をもって、入寮意思の確認とします。</p>
+                                <p>早期募集：大学の合格発表後、個別に入寮意思を確認します。<br />一般募集：3月9日中に確認書を提出してください。</p>
                                 <div className="apply-contact-actions">
                                     <Link href="/new-resident-confirmation/">新入寮確認書を確認する <span aria-hidden="true">↗</span></Link>
                                 </div>
-                                <p>春から一緒に生活できるのを楽しみにしています。</p>
+                            </div>
+                        </li>
+                        <li className="apply-step">
+                            <span className="apply-step-number" aria-hidden="true">05</span>
+                            <div className="apply-step-content">
+                                <h3>選考結果のお知らせ</h3>
+                                <p>面接と入寮意思の確認を踏まえて入寮者を決定し、結果をお知らせします。</p>
+                                <p>早期募集：入寮意思の確認後、個別にお知らせします。<br />一般募集：3月10日にお知らせします。</p>
+                            </div>
+                        </li>
+                        <li className="apply-step">
+                            <span className="apply-step-number" aria-hidden="true">06</span>
+                            <div className="apply-step-content">
+                                <h3>入寮</h3>
+                                <p>入寮が決まった方には、今後の手続きをご案内します。春から一緒に生活できることを楽しみにしています。</p>
                             </div>
                         </li>
                     </ol>
