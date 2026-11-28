@@ -23,7 +23,7 @@ export default function Home() {
                             <dd>2027年2月24日〜3月5日</dd>
                         </div>
                     </dl>
-                    <p className="apply-period-note">申込み自体は期間外も可能です。見学・面接は各期間内に行います。</p>
+                    <p className="apply-period-note">申込み自体は期間外も可能です。見学・面接は原則として各期間内に行いますが、期間外をご希望の場合は個別にご相談ください。</p>
                     <ol className="apply-steps">
                         <li className="apply-step">
                             <span className="apply-step-number" aria-hidden="true">01</span>
