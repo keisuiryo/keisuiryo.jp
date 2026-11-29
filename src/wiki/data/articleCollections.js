@@ -1,11 +1,11 @@
 import path from 'path'
 
-const directivePattern = /^\s*\{\{(list|article-list):([^}]+)\}\}\s*$/gm
+const directivePattern = /^\s*\{\{list:([^}]+)\}\}\s*$/gm
 
 function parseDirective(directive) {
-  const match = directive.match(/^\s*\{\{(list|article-list):([^}]+)\}\}\s*$/)
+  const match = directive.match(/^\s*\{\{list:([^}]+)\}\}\s*$/)
   if (!match) throw new Error(`Invalid article list directive: ${directive}`)
-  const [, kind, expression] = match
+  const [, expression] = match
   const [selectorPart, ...options] = expression.split(';')
   const selector = selectorPart.trim() || '.'
   const settings = Object.fromEntries(options.map(option => {
@@ -14,7 +14,7 @@ function parseDirective(directive) {
     return [option.slice(0, separator).trim(), option.slice(separator + 1).trim()]
   }))
 
-  const view = settings.view || (kind === 'article-list' ? 'cards' : 'list')
+  const view = settings.view || 'list'
   if (!['list', 'cards'].includes(view)) throw new Error(`Unsupported list view "${view}" in ${directive.trim()}`)
 
   let limit = settings.limit || 'all'
