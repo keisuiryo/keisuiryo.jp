@@ -93,7 +93,7 @@ export default function Home() {
             <h2 className="contents-title">地図</h2>
             <div id="map-box">
                 <iframe title="渓水寮の周辺地図" width="400" height="600" loading="lazy" allowFullScreen
-                    src="https://www.google.com/maps/embed/v1/place?q=%E6%9D%B1%E5%8C%97%E5%A4%A7%E5%AD%A6YMCA&key=AIzaSyA8C83iekU00w03u-J8Y-E52oCcyD-10jU"></iframe>
+                    src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3133.87046276597!2d140.8593775!3d38.2361131!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x5f8a28810be517f3%3A0x502d2fed9cbc35b0!2z5p2x5YyX5aSn5a2mWU1DQea4k-awtOWvrg!5e0!3m2!1sja!2sjp!4v1796210432190!5m2!1sja!2sjp"></iframe>
             </div>
             </section>
         </Wrapper>
