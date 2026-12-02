@@ -4,7 +4,7 @@ import Script from 'next/script'
 export default function Meta(props) {
     let _title = ""
     if (!props.title) {
-        _title = "東北地区学生YMCA 渓水寮 | 食事付きの学生寮"
+        _title = "仙台の食事付き学生寮・自治寮｜渓水寮（東北地区学生YMCA）"
     } else {
         _title = props.title + " | 東北地区学生YMCA 渓水寮"
     }
