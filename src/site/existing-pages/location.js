@@ -85,7 +85,7 @@ export default function Home() {
                     <p>内科・消化器内科・皮膚科のお医者さんです。</p>
                 </Stack>
                 <Stack title="スーパー" imageSrc="/location/super.webp" imageAlt="渓水寮から徒歩１０分程度で着くヨークベニマル">
-                    {distance("10分", "5分")}
+                    {distance("西の平2丁目35-1", "約10分")}
                 </Stack>
             </div>
             </section>
