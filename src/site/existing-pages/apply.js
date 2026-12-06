@@ -1,7 +1,7 @@
 import Link from 'next/link'
 import Wrapper from '../components/wrapper'
 
-const applicationForm = 'https://docs.google.com/forms/d/e/1FAIpQLSdWS2WnwcJzYkVQO4yTDaKNWCgiW9U0WMb_YFLsTHXNzIK7Og/formResponse'
+const applicationForm = 'https://docs.google.com/forms/d/e/1FAIpQLSdWS2WnwcJzYkVQO4yTDaKNWCgiW9U0WMb_YFLsTHXNzIK7Og/viewform'
 
 export default function Home() {
     return (
