@@ -28,8 +28,8 @@ export default function Home() {
                         <li className="apply-step">
                             <span className="apply-step-number" aria-hidden="true">01</span>
                             <div className="apply-step-content">
-                                <h3>見学・相談</h3>
-                                <p>渓水寮での生活についてご説明します。受験当日の見学や、直前の見学にも対応できます。見学・入寮を希望する方は、申込フォームをご記入のうえ、公式LINE（推奨）またはメールでご連絡ください。</p>
+                                <h3>問い合わせ</h3>
+                                <p>見学・入寮を希望する方は、申込フォームをご記入のうえ、公式LINE（推奨）またはメールでご連絡ください。</p>
                                 <div className="apply-contact-actions">
                                     <a className="apply-contact-primary" href={applicationForm}>申込フォーム <span aria-hidden="true">↗</span></a>
                                     <a href="https://lin.ee/6XMmw9l" target="_blank" rel="noopener noreferrer">公式LINE <span aria-hidden="true">↗</span></a>
@@ -41,22 +41,26 @@ export default function Home() {
                         <li className="apply-step">
                             <span className="apply-step-number" aria-hidden="true">02</span>
                             <div className="apply-step-content">
-                                <h3>入寮申し込み</h3>
-                                <p>見学時に入寮を申し込むことができます。</p>
+                                <h3>見学</h3>
+                                <p>寮を見学し、生活や運営についてご説明します。受験当日や直前の見学にも対応できます。見学を希望される方は、見学・入寮選考書類の１〜３をご記入ください。</p>
+                                <p>見学後、入寮選考を希望する場合は面接に進みます。面接を希望される方は、面接までに書類と作文を記入・提出してください。見学後その場で面接を希望する場合も、面接までに提出が必要です。</p>
+                                <div className="apply-contact-actions">
+                                    <Link href="/visit-selection-form/">見学・入寮選考書類を見る <span aria-hidden="true">↗</span></Link>
+                                </div>
                             </div>
                         </li>
                         <li className="apply-step">
                             <span className="apply-step-number" aria-hidden="true">03</span>
                             <div className="apply-step-content">
                                 <h3>面接</h3>
-                                <p>在寮生が面接を行います。オンラインでの面接や、見学後その場での面接も可能です。</p>
+                                <p>入寮選考を希望する方は、見学・入寮選考書類の１〜５と400字以上の作文を面接までにご提出ください。在寮生が作文をもとに面接を行います。オンラインでの面接や、見学後その場での面接も可能です。</p>
                             </div>
                         </li>
                         <li className="apply-step">
                             <span className="apply-step-number" aria-hidden="true">04</span>
                             <div className="apply-step-content">
                                 <h3>入寮意思の確認</h3>
-                                <p>大学への入学・在籍が確定し、入寮を希望する場合は、新入寮確認書を提出してください。確認書の提出をもって、入寮意思の確認とします。</p>
+                                <p>学校への入学・在籍が確定し、入寮を希望する場合は、新入寮確認書を提出してください。渓水寮を第一志望とし、入学・在籍が確定した場合の入寮を確約できる方は、合格発表前の面接時にも提出できます。確認書の提出をもって、入寮意思の確認とします。</p>
                                 <p>早期募集：大学の合格発表後、個別に入寮意思を確認します。<br />一般募集：3月9日中に確認書を提出してください。</p>
                                 <div className="apply-contact-actions">
                                     <Link href="/new-resident-confirmation/">新入寮確認書を確認する <span aria-hidden="true">↗</span></Link>
@@ -66,16 +70,9 @@ export default function Home() {
                         <li className="apply-step">
                             <span className="apply-step-number" aria-hidden="true">05</span>
                             <div className="apply-step-content">
-                                <h3>選考結果のお知らせ</h3>
+                                <h3>選考結果</h3>
                                 <p>面接と入寮意思の確認を踏まえて入寮者を決定し、結果をお知らせします。</p>
                                 <p>早期募集：入寮意思の確認後、個別にお知らせします。<br />一般募集：3月10日にお知らせします。</p>
-                            </div>
-                        </li>
-                        <li className="apply-step">
-                            <span className="apply-step-number" aria-hidden="true">06</span>
-                            <div className="apply-step-content">
-                                <h3>入寮</h3>
-                                <p>入寮が決まった方には、今後の手続きをご案内します。春から一緒に生活できることを楽しみにしています。</p>
                             </div>
                         </li>
                     </ol>
