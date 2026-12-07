@@ -53,7 +53,7 @@ export default function Home() {
                             <span className="apply-step-number" aria-hidden="true">03</span>
                             <div className="apply-step-content">
                                 <h3>面接</h3>
-                                <p>入寮選考を希望する方は、見学・入寮選考書類の１〜５と400字以上の作文を面接までにご提出ください。在寮生が作文をもとに面接を行います。オンラインでの面接や、見学後その場での面接も可能です。</p>
+                                <p>入寮選考を希望する方は、見学・入寮選考書類の１〜５と400字以上（上限なし）の作文を面接までにご提出ください。在寮生が作文をもとに面接を行います。オンラインでの面接や、見学後その場での面接も可能です。</p>
                             </div>
                         </li>
                         <li className="apply-step">
